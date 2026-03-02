@@ -1,5 +1,5 @@
 # 💫 About Me:
-estou a trabalhar na minha pap que é um inventario escolar (BSD) e para isso estou a usar php, sql, html, javascript e css
+Estou no processo de elaborar a minha Prova de Aptidão Profissional, que consiste no desenvolvimento de um sistema de inventário escolar, utilizando BSD como base. Para isso, estou utilizando as tecnologias PHP, SQL, HTML, JavaScript, e CSS.
 
 
 ## 🌐 Socials:
